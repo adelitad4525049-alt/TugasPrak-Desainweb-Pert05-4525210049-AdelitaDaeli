@@ -39,6 +39,15 @@ Desain menggunakan pendekatan *responsive layout* dengan *breakpoint* pada lebar
 10. Footer: informasi singkat dan hak cipta portal.
 
 
+## Dokumentasi Wireframe
+
+### Tampilan Desktop
+![Wireframe Desktop](Dokumentasi/wireframe_desktop.png)
+
+### Tampilan Mobile
+![Wireframe Mobile](Dokumentasi/wireframe_mobile.png)
+
+
 ## Struktur Proyek
 
 ```text
